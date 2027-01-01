@@ -13,3 +13,5 @@ A double-entry wallet for campus payments, built on PostgreSQL and FastAPI.
     uvicorn app.main:app --reload   # open http://localhost:8000/docs
 
 To start over: docker compose down -v
+
+Started from AI-generated starter code; my changes are tracked in the commit history.
